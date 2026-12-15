@@ -1,0 +1,178 @@
+{
+  "releases": [
+    {
+      "titulo": "Nova unidade de atendimento abre em janeiro",
+      "porta_voz": "Marina Exemplo",
+      "editoria": "cidades",
+      "data_alvo": "2026-12-18",
+      "status": "aprovado"
+    },
+    {
+      "titulo": "Programa de bolsas recebe inscrições",
+      "porta_voz": "Marina Exemplo",
+      "editoria": "educação",
+      "data_alvo": "2026-12-16",
+      "status": "revisao"
+    },
+    {
+      "titulo": "Relatório anual de transparência",
+      "porta_voz": "Paulo Fictício",
+      "editoria": "economia",
+      "data_alvo": "2026-12-10",
+      "status": "rascunho"
+    },
+    {
+      "titulo": "Parceria com biblioteca municipal",
+      "porta_voz": "Paulo Fictício",
+      "editoria": "cultura",
+      "data_alvo": "2026-12-12",
+      "status": "publicado"
+    },
+    {
+      "titulo": "Mutirão de atendimento no sábado",
+      "porta_voz": "Marina Exemplo",
+      "editoria": "cidades",
+      "data_alvo": "2026-12-14",
+      "status": "enviado"
+    }
+  ],
+  "contatos": [
+    {
+      "nome": "Lúcia Repórter (fictícia)",
+      "veiculo": "Jornal da Praça (fictício)",
+      "editoria": "cidades",
+      "email": "lucia@exemplo.invalid",
+      "relacionamento": 5,
+      "ultimo_contato": "2026-11-20"
+    },
+    {
+      "nome": "Rui Colunista (fictício)",
+      "veiculo": "Rádio Bairro (fictícia)",
+      "editoria": "cultura",
+      "email": "rui@exemplo.invalid",
+      "relacionamento": 3,
+      "ultimo_contato": "2026-12-12"
+    },
+    {
+      "nome": "Ana Editora (fictícia)",
+      "veiculo": "Portal Vale (fictício)",
+      "editoria": "economia",
+      "email": "ana@exemplo.invalid",
+      "relacionamento": 4,
+      "ultimo_contato": "2026-12-01"
+    },
+    {
+      "nome": "Tomás Produtor (fictício)",
+      "veiculo": "TV Serrana (fictícia)",
+      "editoria": "educação",
+      "email": "tomas@exemplo.invalid",
+      "relacionamento": 2,
+      "ultimo_contato": "2026-10-30"
+    }
+  ],
+  "mencoes": [
+    {
+      "veiculo": "Jornal da Praça (fictício)",
+      "data": "2026-12-09",
+      "tom": "positivo",
+      "alcance_estimado": 12000,
+      "titulo": "Biblioteca ganha parceira nova"
+    },
+    {
+      "veiculo": "Portal Vale (fictício)",
+      "data": "2026-12-10",
+      "tom": "neutro",
+      "alcance_estimado": 8000,
+      "titulo": "Inscrições de bolsas abrem na segunda"
+    },
+    {
+      "veiculo": "Rádio Bairro (fictícia)",
+      "data": "2026-12-11",
+      "tom": "positivo",
+      "alcance_estimado": 5000,
+      "titulo": "Mutirão atende moradores do centro"
+    },
+    {
+      "veiculo": "TV Serrana (fictícia)",
+      "data": "2026-12-12",
+      "tom": "negativo",
+      "alcance_estimado": 20000,
+      "titulo": "Fila grande no primeiro dia de inscrições"
+    },
+    {
+      "veiculo": "Jornal da Praça (fictício)",
+      "data": "2026-12-13",
+      "tom": "neutro",
+      "alcance_estimado": 9000,
+      "titulo": "Nova unidade deve abrir em janeiro"
+    },
+    {
+      "veiculo": "Portal Vale (fictício)",
+      "data": "2026-12-14",
+      "tom": "positivo",
+      "alcance_estimado": 15000,
+      "titulo": "Atendimento de sábado é elogiado"
+    },
+    {
+      "veiculo": "Rádio Bairro (fictícia)",
+      "data": "2026-12-15",
+      "tom": "positivo",
+      "alcance_estimado": 6000,
+      "titulo": "Porta-voz explica prazos das bolsas"
+    },
+    {
+      "veiculo": "TV Serrana (fictícia)",
+      "data": "2026-12-15",
+      "tom": "neutro",
+      "alcance_estimado": 11000,
+      "titulo": "Relatório anual sai na próxima semana"
+    }
+  ],
+  "crise": {
+    "severidade": "media",
+    "checklist": [
+      {
+        "tarefa": "Confirmar fatos com a área responsável",
+        "feito": true,
+        "critico": true,
+        "responsavel": "Marina Exemplo",
+        "prazo_horas": 1
+      },
+      {
+        "tarefa": "Definir porta-voz único",
+        "feito": true,
+        "critico": true,
+        "responsavel": "Marina Exemplo",
+        "prazo_horas": 2
+      },
+      {
+        "tarefa": "Publicar nota oficial no canal próprio",
+        "feito": false,
+        "critico": true,
+        "responsavel": "Paulo Fictício",
+        "prazo_horas": 4
+      },
+      {
+        "tarefa": "Responder veículos que já procuraram",
+        "feito": false,
+        "critico": false,
+        "responsavel": "Marina Exemplo",
+        "prazo_horas": 6
+      },
+      {
+        "tarefa": "Registrar menções e tom a cada hora",
+        "feito": true,
+        "critico": false,
+        "responsavel": "Equipe fictícia",
+        "prazo_horas": 8
+      },
+      {
+        "tarefa": "Revisar perguntas e respostas prováveis",
+        "feito": false,
+        "critico": false,
+        "responsavel": "Paulo Fictício",
+        "prazo_horas": 12
+      }
+    ]
+  }
+}
